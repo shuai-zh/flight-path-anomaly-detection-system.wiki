@@ -50,7 +50,22 @@ There are three steps in solving this problem:
 2. Render each waypoint with the calculated colors
 3. Render the drone animation for the flight paths
 
+# Main technologies used in the application
+* [Nupic](https://github.com/numenta/nupic) and [nupic.geospatial](nupic.geospatial) as Cortical Learning Algorithm
+* [Flask](http://flask.pocoo.org/) as the web framework
+* [Cesium.js](http://cesiumjs.org/) as the 3D GIS and visualization platform
 
+
+# Conclusions
+After experiments and simulations with this application, I can now draw several conclusions:
+
+* The HTM as one of the implementations of CLA can help with drone flight path anomaly detection effectively with Geospatial Coordinate Encoder
+* For the same start and end points, the more history flight path data provided, the easier for the HTM algorithm to provide reasonable and intelligent results
+* The drone instantaneous velocities greatly influence the speed for the HTM algorithm to calculate the anomaly scores. As the increase in velocity will result in exponential increase in the generating time of a coordinate's SDR(Sparse Distribution Representations) 
+
+# Things could be done in the future
+* Terrain collision detection with terrain data and drone instantaneous altitudes
+* Enable real time anomaly detection with real time GPS data
 
 # References
 * UAV introduction. Retrieved from http://www.theuav.com/
