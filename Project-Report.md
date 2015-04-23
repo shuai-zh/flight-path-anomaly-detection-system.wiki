@@ -41,7 +41,7 @@ There are three steps in solving this problem:
 6. Send the generated drone flight paths to server to analyze
 
 ## Drone anomaly detection analysis
-1. Build the HTM Model with parameters(type as Cortical Learning Algorithm, inference type as Temporal Anomaly, encoder as Geospatial Coordinate Encoder, etc)
+1. Build the HTM Model with parameters (type as Cortical Learning Algorithm, inference type as Temporal Anomaly, encoder as Geospatial Coordinate Encoder, etc)
 2. Run the model with the drone flight paths data and calculate the anomaly score
 3. Send back the anomaly scores to the client
 
