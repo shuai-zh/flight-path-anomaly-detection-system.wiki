@@ -70,6 +70,7 @@ After experiments and simulations with this application, I can now draw several 
 # References
 * UAV introduction. Retrieved from http://www.theuav.com/
 * "Hierarchical temporal memory" in Wikipedia: The Free Encyclopedia; Retrieved from http://en.wikipedia.org/wiki/Hierarchical_temporal_memory
+* Numanta. HIERARCHICAL TEMPORAL MEMORY including HTM Cortical Learning Algorithms. Retrieved from http://numenta.com/assets/pdf/whitepapers/hierarchical-temporal-memory-cortical-learning-algorithm-0.2.1-en.pdf
 * Numenta. Geospatial Tracking White Paper. Retrieved from http://numenta.com/assets/pdf/whitepapers/Geospatial%20Tracking%20White%20Paper.pdf
 * "Geographic information system" in Wikipedia: The Free Encyclopedia; Retrieved from 
 http://en.wikipedia.org/wiki/Geographic_information_system
